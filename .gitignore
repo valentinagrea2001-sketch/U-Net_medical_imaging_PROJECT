@@ -4,3 +4,6 @@ ISIC-2017_Training_Data/
 ISIC-2017_Training_Part1_GroundTruth/
 ISIC-2017_Validation_Data/
 ISIC-2017_Validation_Part1_GroundTruth/
+
+.venv
+/unet_isic2017.pth
