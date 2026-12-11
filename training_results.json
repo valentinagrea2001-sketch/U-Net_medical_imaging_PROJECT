@@ -11,8 +11,8 @@
     "device": "cpu",
     "checkpoint": "unet_isic2017.pth"
   },
-  "completed_epochs": 3,
-  "training_complete": true,
+  "completed_epochs": 4,
+  "training_complete": false,
   "training_history": [
     {
       "epoch": 1,
@@ -34,6 +34,13 @@
       "val_dice": 0.7067,
       "val_iou": 0.5999,
       "val_pixel_accuracy_percent": 90.33
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3042,
+      "val_dice": 0.7608,
+      "val_iou": 0.6598,
+      "val_pixel_accuracy_percent": 92.68
     }
   ],
   "test_metrics": {
