@@ -1,0 +1,60 @@
+{
+  "epoch": 3,
+  "threshold": 0.5,
+  "small_max_fraction": 0.1,
+  "baseline_history": {
+    "epoch": 3,
+    "train_loss": 0.328,
+    "val_dice": 0.7067,
+    "val_iou": 0.5999,
+    "val_pixel_accuracy_percent": 90.33
+  },
+  "dice": {
+    "seuil_0.5": {
+      "Toutes": {
+        "n": 150,
+        "dice": 0.6540679949273666,
+        "iou": 0.5300786413128177
+      },
+      "Petites": {
+        "n": 86,
+        "dice": 0.5563550902920407,
+        "iou": 0.4204353339060448
+      },
+      "Autres l\u00e9sions": {
+        "n": 64,
+        "dice": 0.7853697105310857,
+        "iou": 0.6774118356406689
+      },
+      "Masques vides": {
+        "n": 0,
+        "dice": null,
+        "iou": null
+      }
+    }
+  },
+  "bce_dice": {
+    "seuil_0.5": {
+      "Toutes": {
+        "n": 150,
+        "dice": 0.7499343479052186,
+        "iou": 0.637048494151483
+      },
+      "Petites": {
+        "n": 86,
+        "dice": 0.7260522056630877,
+        "iou": 0.6028644585938647
+      },
+      "Autres l\u00e9sions": {
+        "n": 64,
+        "dice": 0.7820259765430819,
+        "iou": 0.6829832919320324
+      },
+      "Masques vides": {
+        "n": 0,
+        "dice": null,
+        "iou": null
+      }
+    }
+  }
+}
