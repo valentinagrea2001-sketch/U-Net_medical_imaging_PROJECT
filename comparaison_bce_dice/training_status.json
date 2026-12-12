@@ -1,0 +1,13 @@
+{
+  "state": "running",
+  "epoch": 1,
+  "phase": "train",
+  "batch": 12,
+  "batches": 63,
+  "loss": 0.5541868507862091,
+  "pid": 24284,
+  "updated_at": "2026-12-12T14:22:58.807676+00:00",
+  "target_epochs": 3,
+  "device": "cpu",
+  "variant": "bce"
+}
