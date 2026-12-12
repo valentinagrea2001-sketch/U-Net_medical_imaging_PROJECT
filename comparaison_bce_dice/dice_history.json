@@ -1,0 +1,43 @@
+{
+  "config": {
+    "variant": "dice",
+    "seed": 42,
+    "batch_size": 16,
+    "learning_rate": 0.0001,
+    "image_size": [
+      160,
+      240
+    ],
+    "train_signature": "dec70a30efdcc696b1b55133fd325c1871009f507beaa4bb515ae4001d202807",
+    "val_signature": "76440ad8164eedc111cd3a4865a07b4e7c1abb0a3c92b8088bb1225c49ee1358",
+    "device": "mps",
+    "architecture": "UNet_64_128_256_512",
+    "dice_weight": 1.0,
+    "selection_threshold": 0.5
+  },
+  "target_epochs": 3,
+  "best_epoch": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.573326150894165,
+      "val_loss": 0.6153170812129974,
+      "val_dice": 0.5484761460622152,
+      "val_iou": 0.429056027730306
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5066105246543884,
+      "val_loss": 0.6014653201897939,
+      "val_dice": 0.5359752813975016,
+      "val_iou": 0.42429617245992024
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.47228092336654665,
+      "val_loss": 0.5691702461242676,
+      "val_dice": 0.6540680185953776,
+      "val_iou": 0.5300786368052165
+    }
+  ]
+}
