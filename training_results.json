@@ -1,0 +1,49 @@
+{
+  "config": {
+    "train_fraction": 0.5,
+    "train_seed": 42,
+    "training_images": 1000,
+    "validation_images": 150,
+    "test_images": 600,
+    "batch_size": 16,
+    "learning_rate": 0.0001,
+    "epochs": 3,
+    "device": "cpu",
+    "checkpoint": "unet_isic2017.pth"
+  },
+  "completed_epochs": 3,
+  "training_complete": true,
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.528,
+      "val_dice": 0.5979,
+      "val_iou": 0.4954,
+      "val_pixel_accuracy_percent": 87.46
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.381,
+      "val_dice": 0.6856,
+      "val_iou": 0.571,
+      "val_pixel_accuracy_percent": 89.87
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.328,
+      "val_dice": 0.7067,
+      "val_iou": 0.5999,
+      "val_pixel_accuracy_percent": 90.33
+    }
+  ],
+  "test_metrics": {
+    "dice": 0.7255,
+    "iou": 0.6192,
+    "pixel_accuracy_percent": 88.48
+  },
+  "test_per_image_dice_summary": {
+    "images_below_0_50": 112,
+    "images_at_least_0_70": 406,
+    "images_at_least_0_90": 188
+  }
+}
