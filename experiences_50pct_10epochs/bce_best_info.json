@@ -1,0 +1,6 @@
+{
+  "variant": "bce",
+  "best_epoch": 10,
+  "best_val_dice": 0.8041944041351478,
+  "val_threshold": 0.5
+}

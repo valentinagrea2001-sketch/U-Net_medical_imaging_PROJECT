@@ -1,0 +1,38 @@
+{
+  "bce": {
+    "best_epoch": 10,
+    "validation_threshold": 0.5,
+    "validation_metrics": {
+      "loss": null,
+      "accuracy": 0.9335395833333333,
+      "dice": 0.8041944041351478,
+      "iou": 0.7151932811737061
+    },
+    "test_metrics": {
+      "threshold_from_validation": 0.5,
+      "loss": null,
+      "accuracy": 0.9078837673611111,
+      "dice": 0.7829218621862432,
+      "iou": 0.6880675436156647
+    },
+    "weights_file": "c:\\Users\\33605\\Documents\\Etudes\\M2\\Deep learning\\U-Net_medical_imaging_PROJECT\\experiences_50pct_10epochs\\bce_best_model.pth"
+  },
+  "bce_dice": {
+    "best_epoch": 10,
+    "validation_threshold": 0.8,
+    "validation_metrics": {
+      "loss": null,
+      "accuracy": 0.9322329861111112,
+      "dice": 0.8203827376663685,
+      "iou": 0.7297451507300139
+    },
+    "test_metrics": {
+      "threshold_from_validation": 0.8,
+      "loss": null,
+      "accuracy": 0.9099246527777778,
+      "dice": 0.7966712002970356,
+      "iou": 0.7008740655939133
+    },
+    "weights_file": "c:\\Users\\33605\\Documents\\Etudes\\M2\\Deep learning\\U-Net_medical_imaging_PROJECT\\experiences_50pct_10epochs\\bce_dice_best_model.pth"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "bce": {
+    "threshold_from_validation": 0.5,
+    "loss": null,
+    "accuracy": 0.9078837673611111,
+    "dice": 0.7829218621862432,
+    "iou": 0.6880675436156647
+  },
+  "bce_dice": {
+    "threshold_from_validation": 0.8,
+    "loss": null,
+    "accuracy": 0.9099246527777778,
+    "dice": 0.7966712002970356,
+    "iou": 0.7008740655939133
+  }
+}
